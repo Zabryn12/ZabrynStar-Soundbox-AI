@@ -1,0 +1,7 @@
+local.properties
+.gradle/
+app/build/
+build/
+*.pem
+.dev.vars
+owner-dashboard/.wrangler/
